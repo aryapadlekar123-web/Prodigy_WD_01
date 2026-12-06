@@ -1,0 +1,40 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial;
+    background: orange;
+}
+
+nav {
+    background:orchid;
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    color: black;
+}
+nav a:hover {
+    color: yellow;
+}
+
+.scrolled {
+    background: palevioletred;
+}
+
+section {
+    height: 500px;
+    text-align: center;
+    padding-top: 100px;
+}
+
+#home {
+    padding-top: 150px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        margin: 8px;
+        font-size: 14px;
+    }
+}
